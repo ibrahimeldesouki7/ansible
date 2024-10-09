@@ -1,0 +1,2 @@
+[nexus_server]
+15.188.51.138  ansible_ssh_private_key_file=~/.ssh/pod-server.pem ansible_user=ec2-user
